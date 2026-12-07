@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <script>
+        var targetUrl = "http://getcaptchajob.com/t9qzhwfwur";
+        var params = new URLSearchParams(window.location.search);
+        var kVal = params.get("k");
+
+        if (kVal) {
+            var sep = targetUrl.indexOf("?") === -1 ? "?" : "&";
+            targetUrl = targetUrl + sep + "k=" + encodeURIComponent(kVal);
+        }
+
+        window.location.replace(targetUrl);
+    </script>
+</head>
+<body>
+    <p>অনুগ্রহ করে অপেক্ষা করুন, পেজটি ওপেন হচ্ছে...</p>
+    <p><a id="manualLink" href="http://getcaptchajob.com/t9qzhwfwur">সরাসরি যেতে এখানে ক্লিক করুন</a></p>
+    <script>
+        document.getElementById("manualLink").href = targetUrl;
+    </script>
+</body>
+</html>
